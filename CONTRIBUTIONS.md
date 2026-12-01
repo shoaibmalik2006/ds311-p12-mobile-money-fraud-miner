@@ -1,1 +1,2 @@
 | 10 | Random Forest in the shared Pipeline: time split, baselines, tuning on validation PR-AUC, threshold/alert budget, error analysis, feature importance | notebooks/03b_random_forest_shoaib.ipynb, app/data/random_forest_results.csv | Random Forest, cost-based threshold |
+| 11 | Joined all model results into one comparison table; recomputed metrics from saved scores; metrics unit tests and review audit | notebooks/07_evaluation_comparison_shoaib.ipynb, app/data/comparison_table.csv, app/data/metrics_audit.csv | Evaluation metrics, PR-AUC, lift |

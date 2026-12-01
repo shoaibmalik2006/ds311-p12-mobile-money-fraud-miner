@@ -1,0 +1,13 @@
+model,family,features,split,PR-AUC,ROC-AUC,recall@90%precision,precision@80%recall,no_skill,source,lift
+Dummy,Baseline,FULL,validation,0.012975,0.5,0.0,0.012975,0.012975,random_forest_results.csv,1.0
+Dummy,Baseline,FULL,test,0.036739,0.5,0.0,0.036739,0.036739,random_forest_results.csv,1.0
+Decision tree,Baseline,FULL,test,0.999998,1.0,1.0,1.0,0.036739,random_forest_results.csv,27.218707
+Decision tree,Baseline,FULL,validation,1.0,1.0,1.0,1.0,0.012975,random_forest_results.csv,77.072243
+Random Forest,Supervised,FULL,test,1.0,1.0,1.0,1.0,0.036739,random_forest_results.csv,27.21875
+Random Forest,Supervised,FULL,validation,1.0,1.0,1.0,1.0,0.012975,random_forest_results.csv,77.072243
+XGBoost,Supervised,FULL,test,1.0,1.0,1.0,1.0,0.036739,xgboost_results.csv,27.21875
+XGBoost,Supervised,FULL,validation,1.0,1.0,1.0,1.0,0.012975,xgboost_results.csv,77.072243
+Isolation Forest,Unsupervised,FULL,validation,0.274831,0.894449,0.014259,,0.012975,isolation_forest_results.csv,21.181858
+Isolation Forest,Unsupervised,FULL,test,0.445654,0.891395,0.034375,,0.036739,isolation_forest_results.csv,12.130138
+LOF,Unsupervised,FULL,validation,0.423971,0.936249,0.0,,0.012975,lof_results.csv,32.676427
+LOF,Unsupervised,FULL,test,0.594917,0.922755,0.206875,,0.036739,lof_results.csv,16.192903
