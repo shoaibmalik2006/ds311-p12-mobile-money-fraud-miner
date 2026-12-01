@@ -1,0 +1,7 @@
+model,split,PR-AUC,ROC-AUC,recall@90%precision,precision@0.5,recall@0.5,alerts,PR_AUC_local,ROC_AUC_local,recall_at_90pct_precision,precision_at_80pct_recall,alert_budget,precision_at_budget,recall_at_budget
+Dummy (prior),validation,0.012974839664528861,0.5,0.0,0.0,0.0,0,0.012974839664528861,0.5,0.0,0.012974839664528861,,,
+Dummy (prior),test,0.03673938002296211,0.5,0.0,0.0,0.0,0,0.03673938002296211,0.5,0.0,0.03673938002296211,,,
+Decision tree,validation,1.0,1.0,1.0,1.0,1.0,1052,1.0,1.0,1.0,1.0,,,
+Decision tree,test,0.9999984384759526,0.9999999702026222,1.0,0.9993753903810119,1.0,1601,0.9999984384759526,0.9999999702026222,1.0,1.0,,,
+Random Forest,validation,1.0,1.0,1.0,1.0,0.9980988593155894,811,1.0,1.0,1.0,1.0,top 1%,1.0,0.7709125475285171
+Random Forest,test,1.0,1.0,1.0,1.0,0.99875,1200,1.0,1.0,1.0,1.0,top 1%,1.0,0.75
