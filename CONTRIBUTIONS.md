@@ -1,0 +1,1 @@
+| 12 | Test-set evaluation from saved scores: PR-AUC with bootstrap intervals, recall at fixed precision, alert budgets, validation vs test lift (FULL features) | notebooks/08_test_evaluation_shoaib.ipynb, app/data/final_test_comparison.csv | Recall at fixed precision, bootstrap intervals |
