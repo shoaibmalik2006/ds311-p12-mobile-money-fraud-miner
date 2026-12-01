@@ -1,0 +1,7 @@
+features,family,model,PR-AUC,PR-AUC 95% CI,no_skill,lift,ROC-AUC,recall@80%prec,recall@90%prec,recall@90%prec 95% CI,recall@95%prec,recall@99%prec,precision@80%recall,basis
+FULL,Supervised,Random Forest,1.0,"[1.0000, 1.0000]",0.036739,27.21875,1.0,1.0,1.0,"[1.0000, 1.0000]",1.0,1.0,1.0,saved scores
+FULL,Supervised,XGBoost,1.0,"[1.0000, 1.0000]",0.036739,27.21875,1.0,1.0,1.0,"[1.0000, 1.0000]",1.0,1.0,1.0,saved scores
+FULL,Baseline,Decision tree,0.999998,n/a,0.036739,27.218707,1.0,,1.0,n/a,,,,reported (no saved scores)
+FULL,Unsupervised,LOF,0.594917,"[0.5673, 0.6175]",0.036739,16.192903,0.922755,0.248125,0.206875,"[0.1783, 0.2297]",0.175625,0.005625,0.225194,saved scores
+FULL,Unsupervised,Isolation Forest,0.445654,"[0.4196, 0.4712]",0.036739,12.130138,0.891395,0.068125,0.034375,"[0.0247, 0.0548]",0.03375,0.03375,0.147891,saved scores
+FULL,Baseline,Dummy,0.036739,"[0.0367, 0.0367]",0.036739,1.0,0.5,0.0,0.0,"[0.0000, 0.0000]",0.0,0.0,0.036739,saved scores

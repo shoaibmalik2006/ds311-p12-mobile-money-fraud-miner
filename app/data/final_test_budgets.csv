@@ -1,0 +1,21 @@
+features,model,budget,alerts,caught,precision,recall,max possible recall
+FULL,Isolation Forest,top 0.5%,218,166,0.761468,0.10375,0.13625
+FULL,Isolation Forest,top 1%,436,300,0.688073,0.1875,0.2725
+FULL,Isolation Forest,top 2%,871,503,0.577497,0.314375,0.544375
+FULL,Isolation Forest,top 5%,2178,927,0.42562,0.579375,1.0
+FULL,Isolation Forest,K = #frauds,1600,768,0.48,0.48,1.0
+FULL,LOF,top 0.5%,218,209,0.958716,0.130625,0.13625
+FULL,LOF,top 1%,436,366,0.83945,0.22875,0.2725
+FULL,LOF,top 2%,871,624,0.716418,0.39,0.544375
+FULL,LOF,top 5%,2178,1113,0.511019,0.695625,1.0
+FULL,LOF,K = #frauds,1600,978,0.61125,0.61125,1.0
+FULL,Random Forest,top 0.5%,218,218,1.0,0.13625,0.13625
+FULL,Random Forest,top 1%,436,436,1.0,0.2725,0.2725
+FULL,Random Forest,top 2%,871,871,1.0,0.544375,0.544375
+FULL,Random Forest,top 5%,2178,1600,0.734619,1.0,1.0
+FULL,Random Forest,K = #frauds,1600,1600,1.0,1.0,1.0
+FULL,XGBoost,top 0.5%,218,218,1.0,0.13625,0.13625
+FULL,XGBoost,top 1%,436,436,1.0,0.2725,0.2725
+FULL,XGBoost,top 2%,871,871,1.0,0.544375,0.544375
+FULL,XGBoost,top 5%,2178,1600,0.734619,1.0,1.0
+FULL,XGBoost,K = #frauds,1600,1600,1.0,1.0,1.0
