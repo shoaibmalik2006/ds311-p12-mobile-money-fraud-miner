@@ -1,0 +1,15 @@
+feature,impurity_importance,post_transaction
+amountToBalanceRatio,0.17757263629826003,False
+newbalanceDest,0.16789134068407918,True
+origEmptied,0.14399613240732376,True
+oldbalanceOrg,0.09401861473945117,False
+newbalanceOrig,0.08670605201139076,True
+errorBalanceOrig,0.08546658143613657,True
+errorBalanceDest,0.07410668109023986,True
+hour,0.05462265446789555,False
+amount,0.03663970946974367,False
+oldbalanceDest,0.029727630968454332,False
+type_TRANSFER,0.019959972569662657,False
+destZeroBefore,0.013340277577493983,False
+type_CASH_OUT,0.010277348089814233,False
+origBalanceZero,0.0056743681900542735,False
