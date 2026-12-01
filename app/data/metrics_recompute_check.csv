@@ -1,0 +1,15 @@
+model,split,metric,reported (CSV),recomputed,local sklearn,difference,status,computed by
+Isolation Forest,validation,PR-AUC,0.274831,0.274831,0.274831,0.0,OK,metrics.evaluate
+Isolation Forest,validation,recall@90%precision,0.014259,0.014259,0.014259,0.0,OK,metrics.evaluate
+Isolation Forest,test,PR-AUC,0.445654,0.445654,0.445654,0.0,OK,metrics.evaluate
+Isolation Forest,test,recall@90%precision,0.034375,0.034375,0.034375,0.0,OK,metrics.evaluate
+LOF,validation,PR-AUC,0.423971,0.423971,0.423971,0.0,OK,metrics.evaluate
+LOF,validation,recall@90%precision,0.0,0.0,0.0,0.0,OK,metrics.evaluate
+LOF,test,PR-AUC,0.594917,0.594917,0.594917,0.0,OK,metrics.evaluate
+LOF,test,recall@90%precision,0.206875,0.206875,0.206875,0.0,OK,metrics.evaluate
+Random Forest,validation,PR-AUC,1.0,1.0,1.0,0.0,OK,metrics.evaluate
+Random Forest,validation,recall@90%precision,1.0,1.0,1.0,0.0,OK,metrics.evaluate
+Random Forest,test,PR-AUC,1.0,1.0,1.0,0.0,OK,metrics.evaluate
+Random Forest,test,recall@90%precision,1.0,1.0,1.0,0.0,OK,metrics.evaluate
+XGBoost,test,PR-AUC,1.0,1.0,1.0,0.0,OK,metrics.evaluate
+XGBoost,test,recall@90%precision,1.0,1.0,1.0,0.0,OK,metrics.evaluate

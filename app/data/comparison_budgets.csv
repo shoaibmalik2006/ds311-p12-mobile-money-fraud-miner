@@ -1,0 +1,36 @@
+model,split,budget,alerts,frauds caught,precision,recall,lift,max possible recall
+Isolation Forest,validation,top 0.5%,405,195,0.481481,0.185361,37.108858,0.384981
+Isolation Forest,validation,top 1%,811,302,0.37238,0.287072,28.700145,0.770913
+Isolation Forest,validation,top 2%,1622,445,0.274353,0.423004,21.144974,1.0
+Isolation Forest,validation,top 5%,4054,676,0.166749,0.642586,12.851711,1.0
+Isolation Forest,validation,K = #frauds,1052,343,0.326046,0.326046,25.129068,1.0
+Isolation Forest,test,top 0.5%,218,166,0.761468,0.10375,20.726204,0.13625
+Isolation Forest,test,top 1%,436,300,0.688073,0.1875,18.728498,0.2725
+Isolation Forest,test,top 2%,871,503,0.577497,0.314375,15.71875,0.544375
+Isolation Forest,test,top 5%,2178,927,0.42562,0.579375,11.58484,1.0
+Isolation Forest,test,K = #frauds,1600,768,0.48,0.48,13.065,1.0
+LOF,validation,top 0.5%,405,233,0.575309,0.221483,44.340328,0.384981
+LOF,validation,top 1%,811,404,0.49815,0.38403,38.393571,0.770913
+LOF,validation,top 2%,1622,650,0.40074,0.617871,30.885917,1.0
+LOF,validation,top 5%,4054,799,0.197089,0.759506,15.190114,1.0
+LOF,validation,K = #frauds,1052,502,0.477186,0.477186,36.77782,1.0
+LOF,test,top 0.5%,218,209,0.958716,0.130625,26.09504,0.13625
+LOF,test,top 1%,436,366,0.83945,0.22875,22.848767,0.2725
+LOF,test,top 2%,871,624,0.716418,0.39,19.5,0.544375
+LOF,test,top 5%,2178,1113,0.511019,0.695625,13.909306,1.0
+LOF,test,K = #frauds,1600,978,0.61125,0.61125,16.637461,1.0
+Random Forest,validation,top 0.5%,405,405,1.0,0.384981,77.072243,0.384981
+Random Forest,validation,top 1%,811,811,1.0,0.770913,77.072243,0.770913
+Random Forest,validation,top 2%,1622,1052,0.648582,1.0,49.98767,1.0
+Random Forest,validation,top 5%,4054,1052,0.259497,1.0,20.0,1.0
+Random Forest,validation,K = #frauds,1052,1052,1.0,1.0,77.072243,1.0
+Random Forest,test,top 0.5%,218,218,1.0,0.13625,27.21875,0.13625
+Random Forest,test,top 1%,436,436,1.0,0.2725,27.21875,0.2725
+Random Forest,test,top 2%,871,871,1.0,0.544375,27.21875,0.544375
+Random Forest,test,top 5%,2178,1600,0.734619,1.0,19.995409,1.0
+Random Forest,test,K = #frauds,1600,1600,1.0,1.0,27.21875,1.0
+XGBoost,test,top 0.5%,218,218,1.0,0.13625,27.21875,0.13625
+XGBoost,test,top 1%,436,436,1.0,0.2725,27.21875,0.2725
+XGBoost,test,top 2%,871,871,1.0,0.544375,27.21875,0.544375
+XGBoost,test,top 5%,2178,1600,0.734619,1.0,19.995409,1.0
+XGBoost,test,K = #frauds,1600,1600,1.0,1.0,27.21875,1.0

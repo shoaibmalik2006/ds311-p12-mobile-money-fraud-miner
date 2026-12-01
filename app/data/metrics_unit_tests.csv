@@ -1,0 +1,9 @@
+test,expected,got,result,note
+perfect ranking: PR-AUC,1.0,0.9999999999999999,PASS,
+constant scores: PR-AUC = fraud rate,0.1,0.1,PASS,
+hand example: PR-AUC,0.8333333333333334,0.8333333333333333,PASS,
+hand example: recall@90%precision,0.5,0.5,PASS,
+monotone transform keeps PR-AUC,0.8333333333333334,0.8333333333333333,PASS,
+worst ranking: PR-AUC below fraud rate,,0.026194861660274866,PASS,fraud rate 0.051; value must be lower
+score equal to the threshold counts as an alert?,,1.0,INFO,"1 = yes (>=), 0 = no (>)"
+no frauds in the data: ROC-AUC,,,INFO,NaN or an error is the safe behaviour
