@@ -1,0 +1,4 @@
+features,model,val PR-AUC,val no-skill,val lift,test PR-AUC,test no-skill,test lift,lift change
+FULL,Isolation Forest,0.274831,0.012975,21.181858,0.445654,0.036739,12.130138,-9.051721
+FULL,LOF,0.423971,0.012975,32.676427,0.594917,0.036739,16.192903,-16.483524
+FULL,Random Forest,1.0,0.012975,77.072243,1.0,0.036739,27.21875,-49.853493
