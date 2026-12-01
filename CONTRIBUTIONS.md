@@ -1,0 +1,1 @@
+| 11 | Joined all model results into one comparison table; recomputed metrics from saved scores; metrics unit tests and review audit | notebooks/07_evaluation_comparison_shoaib.ipynb, app/data/comparison_table.csv, app/data/metrics_audit.csv | Evaluation metrics, PR-AUC, lift |
