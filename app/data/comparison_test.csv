@@ -1,0 +1,7 @@
+model,family,features,PR-AUC,no_skill,lift,ROC-AUC,recall@90%precision,precision@80%recall
+Random Forest,Supervised,FULL,1.0,0.036739,27.21875,1.0,1.0,1.0
+XGBoost,Supervised,FULL,1.0,0.036739,27.21875,1.0,1.0,1.0
+Decision tree,Baseline,FULL,0.999998,0.036739,27.218707,1.0,1.0,1.0
+LOF,Unsupervised,FULL,0.594917,0.036739,16.192903,0.922755,0.206875,
+Isolation Forest,Unsupervised,FULL,0.445654,0.036739,12.130138,0.891395,0.034375,
+Dummy,Baseline,FULL,0.036739,0.036739,1.0,0.5,0.0,0.036739
