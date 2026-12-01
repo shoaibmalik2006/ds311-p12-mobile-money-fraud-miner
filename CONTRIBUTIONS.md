@@ -1,0 +1,1 @@
+| 10 | Random Forest in the shared Pipeline: time split, baselines, tuning on validation PR-AUC, threshold/alert budget, error analysis, feature importance | notebooks/03b_random_forest_shoaib.ipynb, app/data/random_forest_results.csv | Random Forest, cost-based threshold |
