@@ -1,0 +1,3 @@
+type,features,both,supervised only,unsupervised only,neither
+CASH_OUT,FULL,525,275,0,0
+TRANSFER,FULL,540,260,0,0

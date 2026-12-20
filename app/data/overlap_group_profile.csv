@@ -1,0 +1,5 @@
+group,frauds,median_amount,share_transfer,share_sender_balance_zero,features
+both,1065.0,953529.64,0.5070422535211268,0.007511737089201878,FULL
+supervised only,535.0,84007.22,0.48598130841121495,0.0,FULL
+unsupervised only,,,,,FULL
+neither,,,,,FULL

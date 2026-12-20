@@ -1,0 +1,2 @@
+features,draft_results_text
+FULL,"With FULL features, at a common budget of 1,600 alerts on the 43,550-row test period (1,600 frauds), Random Forest catches 1,600 frauds (100.0%) and the outlier detectors (Isolation Forest / LOF, either) catch 1,065 (66.6%). 1,065 are caught by both, 535 only by Random Forest, 0 only by the detectors and 0 (0.0%) by neither. No validation-tuned hybrid improves test PR-AUC over Random Forest alone (1.0000) beyond bootstrap noise; the best alert-set hybrid changes the number of frauds caught at K by +0."

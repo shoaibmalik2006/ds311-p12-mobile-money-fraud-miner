@@ -1,0 +1,5 @@
+index,features,budget,alerts,max possible recall,both,supervised only,unsupervised only,neither
+0,FULL,K = #frauds,1600,1.0,1065,535,0,0
+1,FULL,top 1%,436,0.2725,172,264,232,932
+2,FULL,top 2%,871,0.544375,457,414,247,482
+3,FULL,top 5%,2178,1.0,1186,414,0,0

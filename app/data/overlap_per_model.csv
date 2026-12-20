@@ -1,0 +1,5 @@
+index,features,family,alerts,frauds caught,precision (=recall at K),recall,unique catches
+Random Forest,FULL,supervised,1600,1600,1.0,1.0,0
+XGBoost,FULL,supervised,1600,1600,1.0,1.0,0
+Isolation Forest,FULL,unsupervised,1600,768,0.48,0.48,0
+LOF,FULL,unsupervised,1600,978,0.61125,0.61125,0

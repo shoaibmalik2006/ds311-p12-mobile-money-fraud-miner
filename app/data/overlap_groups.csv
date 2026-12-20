@@ -1,0 +1,5 @@
+group,features,frauds,share
+both,FULL,1065,0.665625
+supervised only,FULL,535,0.334375
+unsupervised only,FULL,0,0.0
+neither,FULL,0,0.0

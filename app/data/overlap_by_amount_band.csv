@@ -1,0 +1,5 @@
+amount_band,features,both,supervised only,unsupervised only,neither
+< 10k,FULL,17,31,0,0
+10k-100k,FULL,44,264,0,0
+100k-1M,FULL,486,239,0,0
+>= 1M,FULL,518,1,0,0

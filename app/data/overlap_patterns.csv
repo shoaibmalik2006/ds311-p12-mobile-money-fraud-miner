@@ -1,0 +1,5 @@
+index,features,frauds
+Random Forest + XGBoost + Isolation Forest + LOF,FULL,681
+Random Forest + XGBoost,FULL,535
+Random Forest + XGBoost + LOF,FULL,297
+Random Forest + XGBoost + Isolation Forest,FULL,87
