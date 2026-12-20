@@ -1,0 +1,9 @@
+# Light requirements for the deployed Streamlit app (versions pinned to match the notebooks)
+streamlit>=1.50
+pandas
+numpy
+altair
+pyarrow
+joblib==1.6.0
+scikit-learn==1.6.1
+xgboost==3.4.1
