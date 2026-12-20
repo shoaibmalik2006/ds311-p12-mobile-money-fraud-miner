@@ -1,0 +1,32 @@
+{
+  "model": "LOF (unsupervised, novelty=True)",
+  "seed": 42,
+  "split": "pipeline.time_split",
+  "features": "FULL",
+  "columns": [
+    "amount",
+    "oldbalanceOrg",
+    "oldbalanceDest",
+    "hour",
+    "amountToBalanceRatio",
+    "newbalanceOrig",
+    "newbalanceDest",
+    "errorBalanceOrig",
+    "errorBalanceDest",
+    "type",
+    "origEmptied",
+    "destZeroBefore",
+    "origBalanceZero"
+  ],
+  "n_neighbors": 50,
+  "contamination": "auto",
+  "fit_rows": 50000,
+  "fit_sample": "stratified by type, natural fraud rate, no labels used",
+  "score": "-score_samples (LOF value), rank-rescaled to 0-1 against negative_outlier_factor_ of the fit rows",
+  "alert_budget": "top 2%",
+  "threshold": 0.96244,
+  "threshold_rule": "best F1 on validation",
+  "comparison_budget_fraction": 0.02,
+  "isolation_forest_scores_from": "Drive: isolation_forest_test_scores.parquet (notebook 05)",
+  "sklearn_version": "1.6.1"
+}

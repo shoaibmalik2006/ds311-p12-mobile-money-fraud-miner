@@ -1,0 +1,8 @@
+,,both,only Isolation Forest,only LOF,neither
+overall,frauds,423,80,201,896
+by type,CASH_OUT,169,2,197,432
+by type,TRANSFER,254,78,4,464
+by amount band,100k-1M,11,62,113,539
+by amount band,10k-100k,0,0,16,292
+by amount band,< 10k,0,0,13,35
+by amount band,>= 1M,412,18,59,30

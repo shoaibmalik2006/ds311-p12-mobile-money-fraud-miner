@@ -1,0 +1,9 @@
+variant,type,chosen weight / share,val PR-AUC,test PR-AUC,recall@90%prec,"frauds caught at K=1,600",precision at K,adds vs SUP,loses vs SUP,ΔPR-AUC vs SUP,Δ 95% CI,gain separable from noise,features
+Random Forest alone (SUP),reference,0.0,1.0,1.0,1.0,1600,1.0,0,0,0.0,"[+0.0000, +0.0000]",False,FULL
+H1 rank-average: SUP + Isolation Forest,score,0.0,1.0,1.0,1.0,1600,1.0,0,0,0.0,"[-0.0000, +0.0000]",False,FULL
+H1 rank-average: SUP + LOF,score,0.0,1.0,1.0,1.0,1600,1.0,0,0,0.0,"[-0.0000, +0.0000]",False,FULL
+H1 rank-average: SUP + UNS-mean,score,0.0,1.0,1.0,1.0,1600,1.0,0,0,0.0,"[-0.0000, +0.0000]",False,FULL
+H3 budgeted union: SUP + Isolation Forest,alert set,0.0,,,,1600,1.0,0,0,,,,FULL
+H3 budgeted union: SUP + LOF,alert set,0.0,,,,1600,1.0,0,0,,,,FULL
+H3 budgeted union: SUP + UNS-mean,alert set,0.0,,,,1600,1.0,0,0,,,,FULL
+H4 stacked logistic regression,score,"coef {m: round(float(c), 2) for m, c in zip(stack_cols, lr.coef_[0])}",0.8459878494953901,0.8893030821714399,0.71625,1255,0.784375,0,345,-0.11069691782856006,"[-0.1244, -0.1000]",False,FULL
