@@ -1,0 +1,19 @@
+{
+  "review_cost_per_false_alarm_PKR": 500.0,
+  "review_cost_grid_PKR": [
+    100.0,
+    500.0,
+    2000.0,
+    10000.0
+  ],
+  "capacity_top_k_per_day": [
+    10,
+    20,
+    50,
+    100
+  ],
+  "currency_note": "PaySim amount has no stated currency; one unit is treated as one PKR (assumption).",
+  "cost_formula": "cost = sum(amount of missed frauds) + review_cost * number of false alarms; true alerts are not charged",
+  "threshold_rule": "chosen on the validation period, applied unchanged to the test period",
+  "seed": 42
+}
