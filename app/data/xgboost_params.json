@@ -1,0 +1,38 @@
+{
+  "model": "XGBoost (supervised)",
+  "seed": 42,
+  "sample_frac": 0.1,
+  "split": "pipeline.time_split",
+  "features": "FULL",
+  "columns": [
+    "amount",
+    "oldbalanceOrg",
+    "oldbalanceDest",
+    "hour",
+    "amountToBalanceRatio",
+    "newbalanceOrig",
+    "newbalanceDest",
+    "errorBalanceOrig",
+    "errorBalanceDest",
+    "type",
+    "origEmptied",
+    "destZeroBefore",
+    "origBalanceZero"
+  ],
+  "best_params": {
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "n_estimators": 200,
+    "scale_pos_weight": 1.0,
+    "min_child_weight": 1
+  },
+  "threshold": 0.24213877320289612,
+  "threshold_rule": "best F1 on validation",
+  "alt_thresholds": {
+    "recall_at_90_precision": 0.0013967541744932532,
+    "min_cost": 0.016935295817188323
+  },
+  "review_cost_assumption_PKR": 500,
+  "xgboost_version": "3.4.1",
+  "sklearn_version": "1.6.1"
+}

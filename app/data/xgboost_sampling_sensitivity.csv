@@ -1,0 +1,3 @@
+normals kept,train rows,train frauds,PR_AUC (val)
+5%,137572,5561,0.9991357073105605
+10%,269583,5561,1.0

@@ -1,0 +1,11 @@
+LEAKAGE ABLATION
+Leakage ablation. On the time-based test period (fraud rate 3.67%; no-skill PR-AUC 0.037), removing the post-transaction balance columns changes test PR-AUC as follows: decision tree 1.000 -> 0.999 (gap +0.001, 95% CI Not calculated); random forest 1.000 -> 1.000 (gap +0.000, 95% CI Not calculated); xgboost 1.000 -> 0.999 (gap +0.001, 95% CI Not calculated). The realism gap is the difference between the headline score and the deployable score, because newbalanceOrig, newbalanceDest and features derived from them are only known after the transaction settles.
+Group ablation: without the derived balance features (E3) the models score decision tree 1.000, random forest 1.000, xgboost 0.999; without the raw new-balance columns (E4) they score decision tree 0.999, random forest 1.000, xgboost 1.000.
+Single column (decision tree): adding only newbalanceOrig to the deployable features lifts test PR-AUC by +0.001.
+Single column (xgboost): adding only errorBalanceOrig to the deployable features lifts test PR-AUC by +0.001.
+Control: adding isFlaggedFraud to the deployable features changes test PR-AUC by decision tree +0.0000, random forest +0.0000, xgboost +0.0000, so it is excluded from every feature list (it is the simulator's own rule, not a signal).
+
+SAMPLING SENSITIVITY
+Sampling sensitivity, FULL features: moving from 5% to 10% of normal rows in training (mean over seeds [42, 43, 44]) changes test PR-AUC by decision tree +0.0007 (within noise); random forest -0.0000 (within noise); xgboost -0.0001 (within noise).
+Sampling sensitivity, DEPLOYABLE features: moving from 5% to 10% of normal rows in training (mean over seeds [42, 43, 44]) changes test PR-AUC by decision tree -0.0012 (clear); random forest -0.0000 (within noise); xgboost +0.0000 (within noise).
+The training fraud share falls from 4.0% (at 5%) to 2.1% (at 10%); PR-AUC depends on the ranking of test rows, and changing the training share can affect the learned ranking as well as probability calibration. The results above show the observed effect. Sampling the test set, in contrast, would inflate PR-AUC by +0.000 to +0.001 for the same scores, which is why validation and test keep the natural rate.

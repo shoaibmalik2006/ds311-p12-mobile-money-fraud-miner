@@ -1,0 +1,15 @@
+feature,mean_abs_shap,share,post_transaction
+errorBalanceOrig,3.8993127,0.50658303,True
+amountToBalanceRatio,1.2099973,0.15719798,False
+newbalanceOrig,0.77112067,0.100180894,True
+oldbalanceDest,0.53702426,0.069768034,False
+origEmptied,0.22780247,0.02959518,True
+oldbalanceOrg,0.20671271,0.026855282,False
+amount,0.2025754,0.02631778,False
+hour,0.18156335,0.02358798,False
+origBalanceZero,0.1534306,0.019933086,False
+errorBalanceDest,0.14354984,0.018649418,True
+newbalanceDest,0.092932016,0.012073354,True
+destZeroBefore,0.054659937,0.007101199,False
+type_CASH_OUT,0.014629674,0.0019006283,False
+type_TRANSFER,0.0019712572,0.0002560978,False

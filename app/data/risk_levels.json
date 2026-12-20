@@ -1,0 +1,9 @@
+{
+  "low_max": 0.1,
+  "high_min": 0.5,
+  "method": "sigmoid",
+  "default_threshold": 0.5,
+  "derived_on": "validation (steps 501-600), calibrated probabilities",
+  "fallback_default_bands": true,
+  "rule": "High: lowest cut-off with >=90% precision; Low: highest cut-off still catching >=99% of frauds"
+}

@@ -1,0 +1,7 @@
+level,rows,frauds,fraud_rate,share_of_all_frauds,split
+Low,80029.0,1.0,1.2495470391982906e-05,0.0009505703422053232,validation
+Medium,0.0,0.0,,0.0,validation
+High,1051.0,1051.0,1.0,0.9990494296577946,validation
+Low,41951.0,1.0,2.38373340325618e-05,0.000625,test
+Medium,0.0,0.0,,0.0,test
+High,1599.0,1599.0,1.0,0.999375,test

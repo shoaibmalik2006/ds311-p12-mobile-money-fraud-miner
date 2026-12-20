@@ -1,0 +1,3 @@
+model,split,PR-AUC,ROC-AUC,recall@90%precision,precision@0.5,recall@0.5,alerts,PR_AUC_check,recall_at_90_precision,precision_at_80_recall,threshold,precision_at_threshold,recall_at_threshold,expected_cost_PKR,review_cost_assumption_PKR,features,sample_frac,param_max_depth,param_learning_rate,param_n_estimators,param_scale_pos_weight,param_min_child_weight
+XGBoost (supervised),validation,1.0,1.0,1.0,1.0,0.9990494296577946,1052,1.0,1.0,1.0,0.24213877320289612,1.0,1.0,0.0,500,FULL,0.1,3,0.05,200,1.0,1
+XGBoost (supervised),test,1.0,0.9999999999999999,1.0,1.0,0.999375,1599,1.0,1.0,1.0,0.24213877320289612,1.0,0.999375,399045.08,500,FULL,0.1,3,0.05,200,1.0,1
